@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Regenerates every table, figure and number of the manuscript and the supplement.
+# Regenerates every table, figure and number of the manuscript.
 # Outputs are written to results/ and figures/. The full run takes several minutes,
 # most of it in solver_large.py.
 set -euo pipefail

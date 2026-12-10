@@ -8,7 +8,7 @@ K_i = K_ix (x) I + I (x) K_iy and the spatial eigenvectors are Kronecker product
 Preconditioners, all applied on the right with GMRES(m+2), x0 = 0, at most 3 cycles,
 tolerance 1e-8 on the original residual:
   trace-ratio : W = (I - beta/(beta+k) S)^{-1}, applied with Algorithm 2;
-  optimal     : Frobenius-optimal W of Theorem 3.1 (Algorithm 1), applied with Algorithm 2;
+  optimal     : Frobenius-optimal W of Theorem 4.1 (Algorithm 1), applied with Algorithm 2;
   circulant   : block circulant (alpha = 1) of McDonald, Pestana and Wathen;
   alpha-circ  : block alpha-circulant with alpha = sqrt(k) (Lin and Ng).
 A block forward substitution (time stepping) is the direct reference.

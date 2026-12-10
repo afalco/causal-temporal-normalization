@@ -1,6 +1,6 @@
 """Checks Algorithms 1 and 2 of the manuscript against the dense formulas.
 
-Algorithm 1 computes the Frobenius-optimal filter of Theorem 3.1 from three
+Algorithm 1 computes the Frobenius-optimal filter of Theorem 4.1 from three
 spatial inner products and an O(m) recurrence, without forming G and H.
 Algorithm 2 applies L_W^{-1} through
     X_W + lambda I = W T_lambda,   T_lambda = P + t0 I + t1 D + lambda (I - B),

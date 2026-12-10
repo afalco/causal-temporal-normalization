@@ -13,8 +13,8 @@ Also: a randomized parameter sweep of (iii), sharpness in the horizon, sensitivi
 filter constant, the zero of the unfiltered symbol, and the case theta <= 0.
 Writes results/constant_filter_bound.csv.
 
-Manuscript notation (Section 4): c -> beta, S -> bar K, theta -> chi, mu(s) -> underline f_s;
-Lemma 4.2, Theorem 4.3 and Proposition 4.4.
+Manuscript notation (Section 5): c -> beta, S -> bar K, theta -> chi, mu(s) -> underline f_s;
+Lemma 5.2, Theorem 5.3 and Proposition 5.4.
 """
 import csv
 from pathlib import Path

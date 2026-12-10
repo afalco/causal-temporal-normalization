@@ -14,7 +14,7 @@ For every grid, contrast and temporal multiplier W the script records
   * ||W||_2.
 A block forward substitution (time stepping) reference is written as the
 filter 'time-stepping': it is a direct method with m spatial solves.
-Outputs: results/solver_check.csv (seed 2026, as in Table 3),
+Outputs: results/solver_check.csv (seed 2026, as in Table 5),
          results/solver_seeds.csv (all seeds), results/solver_conditioning.csv.
 """
 import csv
@@ -34,7 +34,7 @@ def stiffness(faces, h):
 
 
 def unit_filter(K0, K1, m, k):
-    """Return W^{-1} = I - B of Theorem 3.1 (unit lower bidiagonal)."""
+    """Return W^{-1} = I - B of Theorem 4.1 (unit lower bidiagonal)."""
     n = len(K0)
     U = K0 - np.eye(n) * np.trace(K0) / n
     V = K1 - np.eye(n) * np.trace(K1) / n

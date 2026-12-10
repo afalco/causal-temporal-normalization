@@ -1,9 +1,9 @@
 """Separates the temporal and spatial discretization errors of the manufactured solutions.
 
 Temporal study: fine fixed spatial grid (n = 1023 interior nodes) and m = 16..256 time steps,
-solved all-at-once with the temporal normalization (as in Table 2).
+solved all-at-once with the temporal normalization (as in Table 4).
 Spatial study: fine fixed time step (m = 65536) and n = 7..127, solved by marching the
-uneliminated derivative chain (the independent solver of Section 6.2).
+uneliminated derivative chain (the independent solver of Section 7.2).
 Each error is the relative Frobenius error against the sampled exact solution.
 Run next to experiments.py:  OPENBLAS_NUM_THREADS=1 python split_errors.py
 Writes results/split_errors.csv.

@@ -7,10 +7,10 @@ Each rank-one term x (x) y minimises the residual of the current system
 as in the greedy algorithm analysed by Ammar, Chinesta and Falco. The
 system is either the original space-time matrix or its temporal
 normalization (Q^{-1} (x) I for MGT and VWE, the Frobenius-optimal causal W
-of Theorem 3.1 for heterogeneous MGT). The error is measured against the
+of Theorem 4.1 for heterogeneous MGT). The error is measured against the
 exact discrete solution, in relative Frobenius norm, and compared with the
 best rank-r approximation (truncated SVD). Two solutions are used: the
-rank-two manufactured field of Section 6.2 sampled on the grid, and the
+rank-two manufactured field of Section 7.2 sampled on the grid, and the
 solution for a unit load with zero data (numerically full rank). The median
 over three random initialisations is reported.
 Outputs: results/greedy_check.csv and figures/greedy_rank.pdf.

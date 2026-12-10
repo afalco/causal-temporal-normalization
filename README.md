@@ -2,9 +2,9 @@
 
 This repository contains the scripts and outputs behind every table, figure and number of the article
 
-> J. A. Conejero, A. Falcó and M. Martínez-García, *Optimal causal temporal normalization of space-time operators with mixed derivatives*,
+> J. A. Conejero, A. Falcó and M. Murillo-Arcila, *Optimal causal temporal normalization of space-time operators with mixed derivatives*.
 
-and of its supplementary material. Section, table, theorem and figure numbers below refer to the article.
+Section, table, theorem and figure numbers below refer to the article.
 
 ## Contents
 
@@ -40,14 +40,14 @@ python split_errors.py
 | `causal_checks.py` | Fixed-space time refinement and an independent two-lag Cholesky, Bellman and least-squares comparison in `causal_checks.csv`. |
 | `vwe_gain.py` | Finite-window singular gains and exact envelopes in `vwe_gain.csv`. Produces `vwe_gain.pdf`. |
 | `solver_check.py` | Right-preconditioned GMRES for three temporal multipliers and five loads (seeds 2026–2030), with the original residual and SciPy convergence flag, plus a block time-stepping reference. Writes `solver_check.csv` (seed 2026), `solver_seeds.csv` (all loads) and `solver_conditioning.csv` (exact `‖L_W‖₂`, `‖L_W⁻¹‖₂`, `‖W‖₂` and, for `W=I`, the smallest modulus of a zero of the temporal symbol). |
-| `greedy_check.py` | Supplementary material, Section S1 and Figure S1. Pure greedy rank-one updates (ALS) on the original and temporally normalized systems for MGT, VWE and heterogeneous MGT, compared with the truncated SVD. Writes `greedy_check.csv` and `greedy_rank.pdf`. |
-| `constant_filter_bound.py` | Checks Lemma 4.2, Theorem 4.3 and Proposition 4.4 (trace-ratio filter, Section 4; the numerical counterpart is Section 6.4): the factorization L_W = (W⊗I)M, the exact ‖L_W⁻¹‖₂ against the symbol and explicit bounds for m = 16–256, a randomized sweep of the explicit bound, sharpness in the horizon, sensitivity to the filter constant, the zero of the unfiltered symbol and the case χ ≤ 0. In the code, `c`, `S`, `theta` and `mu` stand for β, K̄, χ and the lower bound f̲ of the manuscript. Writes `constant_filter_bound.csv`. Imports `setup` from `solver_check.py`. |
+| `greedy_check.py` | Additional experiment, not reported in the article. Pure greedy rank-one updates (ALS) on the original and temporally normalized systems for MGT, VWE and heterogeneous MGT, compared with the truncated SVD. Writes `greedy_check.csv` and `greedy_rank.pdf`. |
+| `constant_filter_bound.py` | Checks Lemma 5.2, Theorem 5.3 and Proposition 5.4 (trace-ratio filter, Section 5; the numerical counterpart is Section 7.4): the factorization L_W = (W⊗I)M, the exact ‖L_W⁻¹‖₂ against the symbol and explicit bounds for m = 16–256, a randomized sweep of the explicit bound, sharpness in the horizon, sensitivity to the filter constant, the zero of the unfiltered symbol and the case χ ≤ 0. In the code, `c`, `S`, `theta` and `mu` stand for β, K̄, χ and the lower bound f̲ of the manuscript. Writes `constant_filter_bound.csv`. Imports `setup` from `solver_check.py`. |
 | `algorithm_check.py` | Implements Algorithm 1 (Frobenius-optimal filter from three spatial inner products and an O(m) recurrence) and Algorithm 2 (application of L_W⁻¹ through X_W + λI = W(T₀ + λL), linear in m) and compares them with the dense formulas for m = 16–256. Writes `algorithm_check.csv` with relative errors and indicative single-thread timings of Algorithm 2 and of the dense reference. Imports `setup` and `unit_filter` from `solver_check.py`. |
-| `gmres_bound_check.py` | Checks Corollary 4.5 for m = 16–128: ‖E‖₂ and its face bound, the bound ν and the exact ν\*, the GMRES history (seed 2026), the predicted number of steps and the largest ratio of the residual to its bound. Writes `gmres_bound.csv`. Imports `setup` from `solver_check.py`. |
-| `solver_large.py` | Manuscript Table 5: trace-ratio and Frobenius-optimal filters (Algorithm 2) against the block circulant and block α-circulant (α = √k) preconditioners, in 1D for m = 16–256 and in 2D (anisotropic separable medium) for m = 16–64, plus block time stepping. Writes `solver_large.csv` with iterations, residuals and indicative single-thread timings. Run `python solver_large.py 1:256` (dimension:m) to recompute a single case. Imports `algorithm1` from `algorithm_check.py`. |
-| `split_errors.py` | Separates the temporal and spatial errors of the manufactured solutions (Section 6.2): refinement in time with n = 1023 fixed (all-at-once normalized solver) and in space with m = 65536 fixed (derivative-chain solver). Writes `split_errors.csv`. Imports from `experiments.py`. |
+| `gmres_bound_check.py` | Checks Corollary 5.5 for m = 16–128: ‖E‖₂ and its face bound, the bound ν and the exact ν\*, the GMRES history (seed 2026), the predicted number of steps and the largest ratio of the residual to its bound. Writes `gmres_bound.csv`. Imports `setup` from `solver_check.py`. |
+| `solver_large.py` | Manuscript Table 6: trace-ratio and Frobenius-optimal filters (Algorithm 2) against the block circulant and block α-circulant (α = √k) preconditioners, in 1D for m = 16–256 and in 2D (anisotropic separable medium) for m = 16–64, plus block time stepping. Writes `solver_large.csv` with iterations, residuals and indicative single-thread timings. Run `python solver_large.py 1:256` (dimension:m) to recompute a single case. Imports `algorithm1` from `algorithm_check.py`. |
+| `split_errors.py` | Separates the temporal and spatial errors of the manufactured solutions (Section 7.2): refinement in time with n = 1023 fixed (all-at-once normalized solver) and in space with m = 65536 fixed (derivative-chain solver). Writes `split_errors.csv`. Imports from `experiments.py`. |
 
-Every tabulated field error is relative to the sampled exact solution. The original matrix defect, the field error and the solver residual are distinct quantities (Table 1 of the article). The simulations use dimensionless parameters and no experimental measurements. The timings in `algorithm_check.csv` and `solver_large.csv` are indicative single-thread wall-clock times of a Python implementation.
+Every tabulated field error is relative to the sampled exact solution. The original matrix defect, the field error and the solver residual are distinct quantities (Table 2 of the article). The simulations use dimensionless parameters and no experimental measurements. The timings in `algorithm_check.csv` and `solver_large.csv` are indicative single-thread wall-clock times of a Python implementation.
 
 ## License
 
