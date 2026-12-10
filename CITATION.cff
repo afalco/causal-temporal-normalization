@@ -3,6 +3,7 @@ message: "If you use this code, please cite the accompanying article."
 title: "Optimal causal temporal normalization of space-time operators with mixed derivatives: code and data"
 type: software
 license: MIT
+repository-code: "https://github.com/afalco/causal-temporal-normalization"
 authors:
   - given-names: J. Alberto
     family-names: Conejero
