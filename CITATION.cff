@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "Optimal causal temporal normalization of space-time operators with mixed derivatives: code and data"
+type: software
+license: MIT
+authors:
+  - given-names: J. Alberto
+    family-names: Conejero
+    affiliation: "Instituto Universitario de Matemática Pura y Aplicada, Universitat Politècnica de València"
+  - given-names: Antonio
+    family-names: Falcó
+    affiliation: "Universidad CEU Cardenal Herrera"
+  - given-names: Marina
+    family-names: Martínez-García
+    affiliation: "Universitat Jaume I"
+keywords:
+  - space-time discretization
+  - Kronecker sum
+  - mixed derivatives
+  - causal normalization
+  - all-at-once preconditioning
